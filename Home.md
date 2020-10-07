@@ -1,4 +1,4 @@
-### Communication Policies
+# Communication Policies
 
 ## Timeliness of replies on all social media:
 As a team, we have decided to use messenger as our primary form of direct communication. We did not have an exact time when to reply but we do expect all members to reply as soon as they see it.
