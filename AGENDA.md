@@ -3,6 +3,6 @@
 * Work on Homework 2
 
 ### Notes
-Team Member:
+### Team Member:
 - 
 - 
