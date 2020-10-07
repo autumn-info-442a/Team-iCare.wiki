@@ -8,3 +8,6 @@ We decided not to use it.
 
 ## When someone asks a question, who should reply? The "right" person or everyone? You want a policy that prevents silence.
 Everyone that knows the answer should reply and we expect all members to respond in a way whether that is a message, emoji, or anything that indicates they have seen what is being discussed.
+
+## Meeting Times
+We decided to meet twice in in-class meetings and we will decide any day above 7 pm if needed. This will work with everyone's timezone.
