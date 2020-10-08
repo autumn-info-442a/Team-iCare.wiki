@@ -12,5 +12,6 @@ Meeting ID: 814 402 3435
 * How is “healthy” defined?
 * What are some previous solutions?
 * In what aspect does technology negatively affect teens’ lives? 
+* What are some specific apps, design choices, or habits that negatively affect teens’ lives? 
 * What are the stakeholders for the issue? 
 * What existing strategies help (teens, young adults, etc) self regulate their screen time?
