@@ -8,6 +8,6 @@
 1. Think about the basic concept of what website you want to make as a solution to our problem. You don't need to think about it in detail now but at least you can give an idea to the designer.
 
 ### Notes
-### Team Member that attend the meeting:
+### Team Member that attend the meeting: Spencer, Yichi, Jimmy and Samuel.
 - 
 - 
