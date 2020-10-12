@@ -15,3 +15,16 @@ Meeting ID: 814 402 3435
 * What are some specific apps, design choices, or habits that negatively affect teens’ lives? 
 * What are the stakeholders for the issue? 
 * What existing strategies help (teens, young adults, etc) self regulate their screen time?
+
+## Notes:
+Everyone attended the meeting and it went well. We finished our first Group Homework and we succeed in determining what problem we want to address. Our problem statement here is "Helping kids live a healthy life with technology".
+
+1. Should our app target parent or teens or child
+Child (age 7-12) in the US
+
+2. What platform should we focus? YouTube
+
+3. The problem
+- YouTube’s algorithm is really powerful in terms of keeping people hooked
+- Leads to “mindless” viewing
+- Compulsive information seeking
