@@ -28,7 +28,7 @@
 3. Discuss more our website detail and how it works.
 
 **TO DO BEFORE CLASS:**
-* For Everyone:
+* **For Everyone:**
 1. Choose at least 2 solutions that could be our final solution.
 2. Do some research about YouTube Kids regulation or features.
 
