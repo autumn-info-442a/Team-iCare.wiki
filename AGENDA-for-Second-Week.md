@@ -8,6 +8,7 @@
 1. Think about the basic concept of what website you want to make as a solution to our problem. You don't need to think about it in detail now but at least you can give an idea to the designer.
 
 ### Notes
-### Team Member that attend the meeting: Spencer, Yichi, Jimmy and Samuel.
-- 
-- 
+### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
+- We did a brainstorming of our solution using Miro with Bubble Diagram.
+- We discussed what counts as evidence of productivity.
+- Got feedback from our TA regarding our mission statement and problem. We should narrow it down more especially with our last open-close question.
