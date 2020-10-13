@@ -23,13 +23,17 @@
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
 
 ## Wednesday (10/14/2020)
-* Ice Breaker Questions
-* For Everyone: **Please read the "Homework 2: Design" instruction before the class start**
-* _**For Designer:**_
-1. Please make a new account of Miro if you don't have it since we will make the interaction design using Miro. However, feel free to use any other app that you are more comfortable with.
-2. Think about the design that can't be complicated from an interactive perspective. Keep your solution simple. Our focus in this class will be on something that is architected well, defect-free, and shipping, not something that is multifaceted and powerful.
+1. We will iterate on the problem statement and narrow it down as simple as we can that based on feedback.
+2. We will keep narrow down to x solutions to continue brainstorming on (features, requirements, interactivity)
+3. Discuss more our website detail and how it works.
+
+**TO DO BEFORE CLASS:**
+* For Everyone:
+1. Choose at least 2 solutions that could be our final solution.
+2. Do some research about YouTube Kids regulation or features.
+
 * _**For Developers:**_
-1. Think about the basic concept of what website you want to make as a solution to our problem. You don't need to think about it in detail now but at least you can give an idea to the designer.
+1. Do some research about how the extension works.
 
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
