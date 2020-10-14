@@ -21,6 +21,9 @@
 
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
+- We practiced how to assign issues from Homework 2.
+- We shared and learned from other teams on how they decomposed their tasks into issues.
+- We decided to track our progress on Trello instead of GitHub.
 
 ## Wednesday (10/14/2020)
 1. We will iterate on the problem statement and narrow it down as simple as we can that based on feedback.
