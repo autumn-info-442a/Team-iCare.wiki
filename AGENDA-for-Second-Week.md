@@ -15,7 +15,7 @@
 - We answered 2 questions from the ice breaker questions.
 
 ## Tuesday (10/13/2020)
-* For Everyone:
+* **For Everyone:**
 1. Work on Lab 2: Issue
 2. Discuss what counts as evidence of productivity (if we still have time)
 
