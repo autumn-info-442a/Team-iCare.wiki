@@ -46,6 +46,7 @@
 
 ## Friday (10/16/2020)
 1. We will work on the solution statement
+
 **TO DO BEFORE CLASS:**
 1. We will keep narrow down to x solutions to continue brainstorming on (features, requirements, interactivity)
 2. Discuss more our website detail and how it works.
