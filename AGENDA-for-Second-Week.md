@@ -40,4 +40,25 @@
 
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
+1. We got our first possible solution which makes mini-games in between YouTube videos (as ads) (learning-based)
+2. Designer created our logo
+3. We learned how to use Trello as our progress tracker
 
+## Friday (10/16/2020)
+1. We will work on the solution statement
+**TO DO BEFORE CLASS:**
+1. We will keep narrow down to x solutions to continue brainstorming on (features, requirements, interactivity)
+2. Discuss more our website detail and how it works.
+
+* **For Everyone:**
+1. Choose at least 2 solutions that could be our final solution.
+
+* _**For Developer:**_
+1. Try to create an extension with placeholder elements for a proof of concept
+2. Look more into the viability of some of the components
+
+* **For Designers:**
+1. Design the low fidelity wireframe.
+
+### Notes
+### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
