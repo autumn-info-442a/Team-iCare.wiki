@@ -53,6 +53,7 @@
 
 * **For Everyone:**
 1. Choose at least 2 solutions that could be our final solution.
+2. Work on the solution statement and specification (draft) 
 
 * _**For Developer:**_
 1. Try to create an extension with placeholder elements for a proof of concept
