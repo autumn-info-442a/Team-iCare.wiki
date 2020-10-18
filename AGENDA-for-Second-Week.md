@@ -64,6 +64,8 @@
 
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
-1. With the extension, a game that occurs in the between videos. How many videos depends on the parents or the duration of the watch time. Set this on the extension (settings). 
-2. Backend is do-able with AWS if we needed.
+1. With the extension, a game that occurs in the between videos. How many videos depends on the parents or the duration of the watch time. Set this on the extension (settings)
+2. Backend is do-able with AWS if we needed
 3. We are trying to save it locally. So we do not have to save it on the server
+4. We will put the notification for parents
+5. We need to make it a download page (website) as our project submission
