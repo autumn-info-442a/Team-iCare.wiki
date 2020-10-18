@@ -44,7 +44,7 @@
 2. Designer created our logo
 3. We learned how to use Trello as our progress tracker
 
-## Friday (10/16/2020)
+## Saturday (10/17/2020)
 1. We will work on the solution statement
 
 **TO DO BEFORE CLASS:**
@@ -64,3 +64,6 @@
 
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
+1. With the extension, a game that occurs in the between videos. How many videos depends on the parents or the duration of the watch time. Set this on the extension (settings). 
+2. Backend is do-able with AWS if we needed.
+3. 
