@@ -70,3 +70,4 @@
 4. We will put the notification for parents
 5. We need to make it a download page (website) as our project submission
 6. Whenever we open the YouTubeKids, there will be the pop-up message
+7. Show an example of the game
