@@ -53,7 +53,7 @@
 
 * **For Everyone:**
 1. Choose at least 2 solutions that could be our final solution.
-2. Work on the solution statement and specification (draft) 
+2. Work on the solution statement and specification (draft)
 
 * _**For Developer:**_
 1. Try to create an extension with placeholder elements for a proof of concept
@@ -64,10 +64,20 @@
 
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
-1. With the extension, a game that occurs in the between videos. How many videos depends on the parents or the duration of the watch time. Set this on the extension (settings)
+1. With the extension, there will be a game that occurs between the videos. How many videos or the duration of the watch time depends on the parents. Parents could set this option on the extension (settings).
 2. Backend is do-able with AWS if we needed
 3. We are trying to save it locally. So we do not have to save it on the server
 4. We will put the notification for parents
-5. We need to make it a download page (website) as our project submission
+5. We need to make a download page (website) as our project submission
 6. Whenever we open the YouTubeKids, there will be the pop-up message
-7. Show an example of the game
+7. Show an example of the game for this Homework 2
+
+## Sunday (10/18/2020)
+1. We will finish the Homework 2
+
+**TO DO BEFORE CLASS:**
+1. Take a look at the solution statement
+
+* **For Everyone:**
+1. Spencer will share his document of Homework 2
+2. Everyone should give feedback on it.
