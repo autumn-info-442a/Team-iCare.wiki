@@ -12,3 +12,4 @@ In-Class Activity:
 1. If you use "and" word in your requirement, may already be as two requirements instead of one.
 2. Focus more on the "interaction" of the app.
 3. Verifiable means whether or not the feature working well.
+4. Focus on what is the matter in the world right now not what is matter with the code.
