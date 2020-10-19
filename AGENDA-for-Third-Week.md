@@ -9,3 +9,5 @@ In-Class Activity:
 
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
+1. If you use "and" word in your requirement, may already be as two requirements instead of one.
+2. 
