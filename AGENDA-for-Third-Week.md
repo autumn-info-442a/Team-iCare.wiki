@@ -10,5 +10,5 @@ In-Class Activity:
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
 1. If you use "and" word in your requirement, may already be as two requirements instead of one.
-2. Focus more about the "interaction" of the app.
-3. 
+2. Focus more on the "interaction" of the app.
+3. Verifiable means whether or not the feature working well.
