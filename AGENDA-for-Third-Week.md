@@ -14,3 +14,15 @@ In-Class Activity:
 3. Verifiable means whether or not the feature working well.
 4. Focus on what is the matter in the world right now not what is matter with the code.
 5. Ask Amy should we make a login page for parents so that kids cannot change the settings
+
+## Wednesday (10/21/2020)
+
+**TO DO BEFORE CLASS:**
+* For Everyone except Spencer: 
+1. Add the requirements as much as you can. (Yichi: game, Jimmy: Setting, Sam: Other)
+
+In-Class Activity:
+1. We will review our requirements together and make it more detailed
+
+### Notes
+### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
