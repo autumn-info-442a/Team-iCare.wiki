@@ -13,3 +13,4 @@ In-Class Activity:
 2. Focus more on the "interaction" of the app.
 3. Verifiable means whether or not the feature working well.
 4. Focus on what is the matter in the world right now not what is matter with the code.
+5. Ask Amy should we make a login page for parents so that kids cannot change the settings
