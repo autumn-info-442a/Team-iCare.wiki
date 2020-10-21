@@ -23,6 +23,6 @@ In-Class Activity:
 
 In-Class Activity:
 1. We will review our requirements together and make it more detailed
-
+2. Revised our Homework 2 if still have enough time
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
