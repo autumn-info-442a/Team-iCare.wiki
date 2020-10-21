@@ -28,4 +28,5 @@ In-Class Activity:
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
 1. In HW 6, you can still explain why we cannot meet the requirements and we won't get any points off
 2. In this class, this project is fine but be sure to give a clear a good reason why you make it
-3. 
+3. We should find out if we can pause a video with our pop-up extension
+4. 
