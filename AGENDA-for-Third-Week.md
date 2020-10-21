@@ -26,3 +26,6 @@ In-Class Activity:
 2. Revised our Homework 2 if still have enough time
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
+1. In HW 6, you can still explain why we cannot meet the requirements and we won't get any points off
+2. In this class, this project is fine but be sure to give a clear a good reason why you make it
+3. 
