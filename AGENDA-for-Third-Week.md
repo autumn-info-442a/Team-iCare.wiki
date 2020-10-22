@@ -30,3 +30,5 @@ In-Class Activity:
 2. In this class, this project is fine but be sure to give a clear a good reason why you make it
 3. We should find out if we can pause a video with our pop-up extension
 4. Changing the math problem to suggestion instruction (custom instruction from parents)
+
+## Sunday (10/25/2020)
