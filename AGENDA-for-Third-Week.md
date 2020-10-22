@@ -34,3 +34,8 @@ In-Class Activity:
 ## Sunday (10/25/2020)
 
 **TO DO BEFORE CLASS:**
+
+In-Class Activity:
+
+### Notes
+### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
