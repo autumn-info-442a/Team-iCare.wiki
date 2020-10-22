@@ -32,3 +32,5 @@ In-Class Activity:
 4. Changing the math problem to suggestion instruction (custom instruction from parents)
 
 ## Sunday (10/25/2020)
+
+**TO DO BEFORE CLASS:**
