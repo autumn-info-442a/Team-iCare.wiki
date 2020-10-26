@@ -36,6 +36,7 @@ In-Class Activity:
 **TO DO BEFORE CLASS:**
 
 In-Class Activity:
+1. We are fixing several points in our requirements.
 
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
