@@ -1,7 +1,7 @@
 ## Monday (10/19/2020)
 
 **TO DO BEFORE CLASS:**
-* For Everyone: 
+* For Everyone:
 **Please read the "Homework 4: Architecture" instruction before the class start**
 
 In-Class Activity:
