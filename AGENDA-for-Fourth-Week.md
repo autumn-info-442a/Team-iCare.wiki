@@ -38,4 +38,5 @@ In-Class Activity:
 
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
-1.
+1. Architecture is helping us to organize something that Google does not organize it for us.
+2. 
