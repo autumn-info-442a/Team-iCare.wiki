@@ -36,6 +36,7 @@ In-Class Activity:
 2. We are going to use Amy feedback as our guideline for how we begin this assignment
 3. We are going to clarify the ownership of a specific part. We are going to decide who will own each component and who they will have to coordinate with to get it built.
 4. Come up with a name and decide who will responsible for that architecture.
+5. We have resubmitted our HW2 and HW3
 
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
