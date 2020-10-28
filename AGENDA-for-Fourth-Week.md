@@ -9,7 +9,8 @@ In-Class Activity:
 
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
-1. 
+1. Spencer will finish the Homework 2
+2. We categorized the architecture based on the several groups that we have defined.
 
 ## Tuesday (10/27/2020)
 
@@ -23,3 +24,18 @@ In-Class Activity:
 3. Our focus is to make our things compatible with Google Extension
 4. We have 2 developers that have great coding experience. If they struggle in learning this new technology then our project will be screwed up or our productivity will go down.
 5. Most of the work will split into the developers and they will learn this as soon as possible and need 1-2 weeks to learn.
+
+## Wednesday (10/28/2020)
+
+**TO DO BEFORE CLASS:**
+* For Everyone:
+**Please read the "Homework 4: Architecture" instruction before the class start**
+
+In-Class Activity:
+1. We will discuss what architectures we need in this project. (All of the models, controllers, and views in your application) (Brainstorm)
+2. We are going to use Amy feedback as our guideline for how we begin this assignment
+3. We are going to clarify the ownership of a specific part. We are going to decide who will own each component and who they will have to coordinate with to get it built.
+
+### Notes
+### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
+1.
