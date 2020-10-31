@@ -42,3 +42,13 @@ In-Class Activity:
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
 1. Architecture is helping us to organize something that Google does not organize it for us.
 2. 
+
+## Friday (10/30/2020)
+
+In-Class Activity:
+1.
+
+### Notes
+### Team Member that attend the meeting: Yichi, Jimmy, and Samuel.
+1. 
+2. 
