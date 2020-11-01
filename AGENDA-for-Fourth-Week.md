@@ -41,14 +41,22 @@ In-Class Activity:
 ### Notes
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
 1. Architecture is helping us to organize something that Google does not organize it for us.
-2. 
 
 ## Friday (10/30/2020)
 
 In-Class Activity:
-1.
+1. We finished our brainstorm on Miro
+2. We turned our brainstorming results from Miro to Google Docs into key points
+
+## Sunday (11/1/2020)
+
+**TO DO BEFORE CLASS:**
+* For Spencer: Make a pseudocode for MessageModel
+* For Sam: 
+
+In-Class Activity:
+1. 
 
 ### Notes
-### Team Member that attend the meeting: Yichi, Jimmy, and Samuel.
+### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
 1. 
-2. 
