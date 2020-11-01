@@ -51,8 +51,10 @@ In-Class Activity:
 ## Sunday (11/1/2020)
 
 **TO DO BEFORE CLASS:**
-* For Spencer: Make a pseudocode for MessageModel
-* For Sam: 
+* For Spencer: Make pseudocode for MessageModel
+* For Sam: Make pseudocode for MonitorModel
+* For Yichi: Make pseudocode for SettingsModel and MessageView
+* For Jimmy: Make pseudocode for SettingsController and SettingsView
 
 In-Class Activity:
 1. 
