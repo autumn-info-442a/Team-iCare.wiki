@@ -18,7 +18,7 @@ In-Class Activity:
 1. We discussed what new technology we will use and how to make things work as desired.
 
 ### Notes
-### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
+### Team Member that attend the meeting: Spencer, Jimmy, and Samuel.
 1. New technology: Google Chrome Extension API, Trello
 2. We will be using HTML, CSS
 3. Our focus is to make our things compatible with Google Extension
@@ -39,7 +39,7 @@ In-Class Activity:
 5. We have resubmitted our HW2 and HW3
 
 ### Notes
-### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
+### Team Member that attend the meeting: Yichi, Jimmy, and Samuel.
 1. Architecture is helping us to organize something that Google does not organize it for us.
 
 ## Friday (10/30/2020)
@@ -56,9 +56,8 @@ In-Class Activity:
 * For Yichi: Make pseudocode for SettingsModel and MessageView
 * For Jimmy: Make pseudocode for SettingsController and SettingsView
 
-In-Class Activity:
-1. 
+**In-Class Activity:**
+1. We commented on HowToo
+2. We consolidated our pseudocode and fixed the errors contained in it
 
-### Notes
-### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
-1. 
+### Team Member that attend the meeting: Yichi, Jimmy, and Samuel.
