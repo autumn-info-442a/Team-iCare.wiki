@@ -13,9 +13,8 @@ In-Class Activity:
 
 **TO DO BEFORE CLASS:**
 * For Everyone:
-**There is no Lab on Tuesday**
-
-**Please read the "Activity: Automated tests" and "HowToo HW5" instructions before the class start**
+- **There is no Lab on Tuesday**
+- **Please read the "Activity: Automated tests" and "HowToo HW5" instructions before the class start**
 
 In-Class Activity:
 1. We will focus and work on number 5 on Homework 5
