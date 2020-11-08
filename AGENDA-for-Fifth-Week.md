@@ -22,5 +22,24 @@ In-Class Activity:
 3. We will go through Wednesday's activity (automated tests)
 
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
-### Notes
-1. 
+
+## Friday (11/6/2020)
+
+**TO DO BEFORE CLASS:**
+
+In-Class Activity:
+1. We worked on number 5 and divided individual tasks for the next meeting
+
+### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
+
+## Sunday (11/8/2020)
+
+**TO DO BEFORE CLASS:**
+* For Everyone:
+- **Finish the verification process (Sam: General and Extension Pop-Up; Spencer: Watch Threshold and Visual; Jimmy: Functionality and Custom Messages; Yichi: Settings and Extension Pop-Up)**
+
+In-Class Activity:
+1. We will go over the verifications we have made for each individual and see if anything changes
+2. Make sure Homework 5 is done and ready to submit
+
+### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
