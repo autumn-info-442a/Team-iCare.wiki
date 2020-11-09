@@ -42,4 +42,4 @@ In-Class Activity:
 1. We will go over the verifications we have made for each individual and see if anything changes
 2. Make sure Homework 5 is done and ready to submit
 
-### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
+### Team Member that attend the meeting: Spencer, Jimmy, and Samuel.
