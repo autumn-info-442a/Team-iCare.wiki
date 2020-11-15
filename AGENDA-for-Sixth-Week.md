@@ -33,6 +33,6 @@ In-Class Activity:
 * Yichi: MessageView
 
 In-Class Activity:
-1.
+1. We will go through each of our individuals tasks
 
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
