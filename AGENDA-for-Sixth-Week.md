@@ -24,7 +24,7 @@ In-Class Activity:
 ## Sunday (11/15/2020)
 
 **TO DO BEFORE CLASS:**
-*For Everyone:
+* For Everyone:
 **Please make sure to finish all of our individual tasks that are stated in the "issues" before the meeting starts**
 
 *Spencer: Branding guidelines
