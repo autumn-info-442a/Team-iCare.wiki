@@ -27,10 +27,10 @@ In-Class Activity:
 * For Everyone:
 **Please make sure to finish all of our individual tasks that are stated in the "issues" before the meeting starts**
 
-*Spencer: Branding guidelines
-*Sam: Extension Pop-Up HTML and CSS
-*Jimmy: SettingView
-*Yichi: MessageView
+* Spencer: Branding guidelines
+* Sam: Extension Pop-Up HTML and CSS
+* Jimmy: SettingView
+* Yichi: MessageView
 
 In-Class Activity:
 1.
