@@ -15,6 +15,6 @@ In-Class Activity:
 ### Team Member that attend the meeting: Spencer, Yichi, Jimmy, and Samuel.
 ### Notes:
 1. Jimmy: continue to work on settingsController.js
-2. Spencer: Help on the CSS file with Jimmy
+2. Spencer: Help on the CSS file with Jimmy (function)
 3. Sam: Connect with Yichi code for the extension
 3. Yichi: Google Chrome stuff MessageView
