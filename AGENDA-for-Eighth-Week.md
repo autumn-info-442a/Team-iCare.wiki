@@ -1,4 +1,4 @@
-## Monday (11/16/2020)
+## Monday (11/23/2020)
 
 **TO DO BEFORE CLASS:**
 * For Everyone:
